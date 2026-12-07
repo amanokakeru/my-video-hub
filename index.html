@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <title>MY VIDEO HUB</title>
+  <style>
+    :root { color-scheme: dark; --bg:#101116; --panel:#191b24; --muted:#a6a8b5; --line:#2b2e3a; --accent:#9b8cff; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(ellipse at 50% -15%, #292343 0, transparent 42%), var(--bg); color:#f5f5fa; font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { padding:54px 22px 36px; text-align:center; border-bottom:1px solid var(--line); }
+    .eyebrow { color:#b9adff; font-size:12px; font-weight:700; letter-spacing:.24em; }
+    h1 { margin:12px 0 10px; font-size:clamp(30px,5vw,52px); letter-spacing:.06em; }
+    header p { margin:0; color:var(--muted); font-size:14px; }
+    main { width:min(1080px, calc(100% - 36px)); margin:38px auto 70px; }
+    .section-head { display:flex; align-items:end; justify-content:space-between; gap:16px; margin-bottom:18px; }
+    h2 { margin:0; font-size:20px; }
+    .count { color:var(--muted); font-size:12px; letter-spacing:.12em; }
+    .videos { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+    .card { min-width:0; overflow:hidden; background:rgba(25,27,36,.92); border:1px solid var(--line); border-radius:18px; box-shadow:0 16px 45px #0003; }
+    .player { position:relative; width:100%; aspect-ratio:16/9; background:#08090d; }
+    .player iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+    .info { padding:18px 19px 20px; }
+    .platform { display:inline-flex; align-items:center; gap:7px; color:#c3baff; font-size:11px; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+    .dot { width:7px; height:7px; border-radius:50%; background:var(--accent); }
+    h3 { margin:9px 0 7px; font-size:17px; }
+    .desc { color:var(--muted); font-size:13px; line-height:1.7; margin:0 0 14px; }
+    a { color:#c9c0ff; text-decoration:none; font-size:13px; }
+    a:hover { text-decoration:underline; }
+    footer { text-align:center; padding:24px; border-top:1px solid var(--line); color:#777b89; font-size:12px; }
+    @media (max-width:720px) { header { padding:42px 18px 30px; } .videos { grid-template-columns:1fr; gap:18px; } main { margin-top:28px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">CREATOR'S VIDEO SPACE</div>
+    <h1>MY VIDEO HUB</h1>
+    <p>投稿した動画を、ここからまとめて楽しめます。</p>
+  </header>
+  <main>
+    <div class="section-head">
+      <h2>VIDEOS</h2>
+      <span class="count">01 — 02</span>
+    </div>
+    <section class="videos" aria-label="動画一覧">
+      <article class="card">
+        <div class="player">
+          <iframe src="https://www.youtube-nocookie.com/embed/o1X1KneJNk4"
+            title="YouTube video player" loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="info">
+          <span class="platform"><span class="dot"></span> YouTube</span>
+          <h3>YouTube 動画</h3>
+          <p class="desc">YouTubeに投稿した動画をページ内で再生できます。</p>
+          <a href="https://www.youtube.com/watch?v=o1X1KneJNk4" target="_blank" rel="noopener noreferrer">YouTubeで開く ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="player">
+          <iframe src="https://embed.nicovideo.jp/watch/sm47134677"
+            title="ニコニコ動画プレイヤー" loading="lazy"
+            allow="autoplay; fullscreen" allowfullscreen></iframe>
+        </div>
+        <div class="info">
+          <span class="platform"><span class="dot"></span> NICONICO</span>
+          <h3>ニコニコ動画</h3>
+          <p class="desc">ニコニコ動画のプレイヤーをページ内に表示します。</p>
+          <a href="https://www.nicovideo.jp/watch/sm47134677" target="_blank" rel="noopener noreferrer">ニコニコ動画で開く ↗</a>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>© MY VIDEO HUB</footer>
+</body>
+</html>
