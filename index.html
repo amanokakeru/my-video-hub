@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101116">
-  <title>MY VIDEO HUB</title>
+  <title>OVERWATCH MAD</title>
   <style>
     :root { color-scheme: dark; --bg:#101116; --panel:#191b24; --muted:#a6a8b5; --line:#2b2e3a; --accent:#9b8cff; }
     * { box-sizing:border-box; }
@@ -12,7 +12,6 @@
     header { padding:54px 22px 36px; text-align:center; border-bottom:1px solid var(--line); }
     .eyebrow { color:#b9adff; font-size:12px; font-weight:700; letter-spacing:.24em; }
     h1 { margin:12px 0 10px; font-size:clamp(30px,5vw,52px); letter-spacing:.06em; }
-    header p { margin:0; color:var(--muted); font-size:14px; }
     main { width:min(1080px, calc(100% - 36px)); margin:38px auto 70px; }
     .section-head { display:flex; align-items:end; justify-content:space-between; gap:16px; margin-bottom:18px; }
     h2 { margin:0; font-size:20px; }
@@ -22,10 +21,11 @@
     .player { position:relative; width:100%; aspect-ratio:16/9; background:#08090d; }
     .player iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
     .info { padding:18px 19px 20px; }
+    .meta { display:flex; align-items:center; justify-content:space-between; gap:12px; }
     .platform { display:inline-flex; align-items:center; gap:7px; color:#c3baff; font-size:11px; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
     .dot { width:7px; height:7px; border-radius:50%; background:var(--accent); }
+    .number { color:#85889a; font-size:11px; letter-spacing:.12em; }
     h3 { margin:9px 0 7px; font-size:17px; }
-    .desc { color:var(--muted); font-size:13px; line-height:1.7; margin:0 0 14px; }
     a { color:#c9c0ff; text-decoration:none; font-size:13px; }
     a:hover { text-decoration:underline; }
     footer { text-align:center; padding:24px; border-top:1px solid var(--line); color:#777b89; font-size:12px; }
@@ -34,45 +34,142 @@
 </head>
 <body>
   <header>
-    <div class="eyebrow">CREATOR'S VIDEO SPACE</div>
-    <h1>MY VIDEO HUB</h1>
-    <p>投稿した動画を、ここからまとめて楽しめます。</p>
+    <div class="eyebrow">KAKERU'S VIDEO SPACE</div>
+    <h1>OVERWATCH MAD</h1>
   </header>
   <main>
     <div class="section-head">
       <h2>VIDEOS</h2>
-      <span class="count">01 — 02</span>
+      <span class="count">07 VIDEOS</span>
     </div>
     <section class="videos" aria-label="動画一覧">
       <article class="card">
         <div class="player">
-          <iframe src="https://www.youtube-nocookie.com/embed/o1X1KneJNk4"
-            title="YouTube video player" loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe src="https://embed.nicovideo.jp/watch/sm47134677?jsapi=1&playerId=nico-1" title="ニコニコ動画プレイヤー 1" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
         </div>
         <div class="info">
-          <span class="platform"><span class="dot"></span> YouTube</span>
-          <h3>YouTube 動画</h3>
-          <p class="desc">YouTubeに投稿した動画をページ内で再生できます。</p>
-          <a href="https://www.youtube.com/watch?v=o1X1KneJNk4" target="_blank" rel="noopener noreferrer">YouTubeで開く ↗</a>
+          <div class="meta"><span class="platform"><span class="dot"></span> NICONICO</span><span class="number">01 / 07</span></div>
+          <h3 class="video-title">タイトルを読み込み中…</h3>
+          <a href="https://www.nicovideo.jp/watch/sm47134677" target="_blank" rel="noopener noreferrer">ニコニコ動画で開く ↗</a>
         </div>
       </article>
       <article class="card">
         <div class="player">
-          <iframe src="https://embed.nicovideo.jp/watch/sm47134677"
-            title="ニコニコ動画プレイヤー" loading="lazy"
-            allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <iframe src="https://embed.nicovideo.jp/watch/sm47134730?jsapi=1&playerId=nico-2" title="ニコニコ動画プレイヤー 2" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
         </div>
         <div class="info">
-          <span class="platform"><span class="dot"></span> NICONICO</span>
-          <h3>ニコニコ動画</h3>
-          <p class="desc">ニコニコ動画のプレイヤーをページ内に表示します。</p>
-          <a href="https://www.nicovideo.jp/watch/sm47134677" target="_blank" rel="noopener noreferrer">ニコニコ動画で開く ↗</a>
+          <div class="meta"><span class="platform"><span class="dot"></span> NICONICO</span><span class="number">02 / 07</span></div>
+          <h3 class="video-title">タイトルを読み込み中…</h3>
+          <a href="https://www.nicovideo.jp/watch/sm47134730" target="_blank" rel="noopener noreferrer">ニコニコ動画で開く ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="player">
+          <iframe id="youtube-3" src="https://www.youtube.com/embed/LUI6iZa5j4I?list=PL9FRx6njIGnqXIURnRf0kmJEQWXEMXS4d&enablejsapi=1" title="YouTube 動画 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="info">
+          <div class="meta"><span class="platform"><span class="dot"></span> YouTube</span><span class="number">03 / 07</span></div>
+          <h3 class="video-title">タイトルを読み込み中…</h3>
+          <a href="https://www.youtube.com/watch?v=LUI6iZa5j4I&list=PL9FRx6njIGnqXIURnRf0kmJEQWXEMXS4d&index=3" target="_blank" rel="noopener noreferrer">YouTubeで開く ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="player">
+          <iframe id="youtube-4" src="https://www.youtube.com/embed/zFse4hnaK8A?list=PL9FRx6njIGnqXIURnRf0kmJEQWXEMXS4d&enablejsapi=1" title="YouTube 動画 4" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="info">
+          <div class="meta"><span class="platform"><span class="dot"></span> YouTube</span><span class="number">04 / 07</span></div>
+          <h3 class="video-title">タイトルを読み込み中…</h3>
+          <a href="https://www.youtube.com/watch?v=zFse4hnaK8A&list=PL9FRx6njIGnqXIURnRf0kmJEQWXEMXS4d&index=4" target="_blank" rel="noopener noreferrer">YouTubeで開く ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="player">
+          <iframe id="youtube-5" src="https://www.youtube.com/embed/GOldo1vhEss?list=PL9FRx6njIGnqXIURnRf0kmJEQWXEMXS4d&enablejsapi=1" title="YouTube 動画 5" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="info">
+          <div class="meta"><span class="platform"><span class="dot"></span> YouTube</span><span class="number">05 / 07</span></div>
+          <h3 class="video-title">タイトルを読み込み中…</h3>
+          <a href="https://www.youtube.com/watch?v=GOldo1vhEss&list=PL9FRx6njIGnqXIURnRf0kmJEQWXEMXS4d&index=5" target="_blank" rel="noopener noreferrer">YouTubeで開く ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="player">
+          <iframe id="youtube-6" src="https://www.youtube.com/embed/qsS1tiEYAjg?list=PL9FRx6njIGnqXIURnRf0kmJEQWXEMXS4d&enablejsapi=1" title="YouTube 動画 6" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="info">
+          <div class="meta"><span class="platform"><span class="dot"></span> YouTube</span><span class="number">06 / 07</span></div>
+          <h3 class="video-title">タイトルを読み込み中…</h3>
+          <a href="https://www.youtube.com/watch?v=qsS1tiEYAjg&list=PL9FRx6njIGnqXIURnRf0kmJEQWXEMXS4d&index=6" target="_blank" rel="noopener noreferrer">YouTubeで開く ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="player">
+          <iframe id="youtube-7" src="https://www.youtube.com/embed/Bhk_34n9PXE?list=PL9FRx6njIGnqXIURnRf0kmJEQWXEMXS4d&enablejsapi=1" title="YouTube 動画 7" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="info">
+          <div class="meta"><span class="platform"><span class="dot"></span> YouTube</span><span class="number">07 / 07</span></div>
+          <h3 class="video-title">タイトルを読み込み中…</h3>
+          <a href="https://www.youtube.com/watch?v=Bhk_34n9PXE&list=PL9FRx6njIGnqXIURnRf0kmJEQWXEMXS4d&index=9" target="_blank" rel="noopener noreferrer">YouTubeで開く ↗</a>
         </div>
       </article>
     </section>
   </main>
-  <footer>© MY VIDEO HUB</footer>
+  <footer>© KAKERU'S VIDEO SPACE</footer>
+
+  <script>
+    // YouTube: official IFrame Player API provides the title via getVideoData().
+    (function () {
+      const youtubeFrames = Array.from(document.querySelectorAll('iframe[id^="youtube-"]'));
+      function applyYouTubeTitles() {
+        if (!window.YT || !YT.Player) return;
+        youtubeFrames.forEach((frame) => {
+          if (frame.dataset.titleApiAttached) return;
+          frame.dataset.titleApiAttached = 'true';
+          new YT.Player(frame, {
+            events: {
+              onReady: (event) => update(event.target),
+              onStateChange: (event) => update(event.target)
+            }
+          });
+        });
+      }
+      function update(player) {
+        try {
+          const data = player.getVideoData();
+          if (data && data.title) {
+            const frame = player.getIframe();
+            const heading = frame.closest('.card').querySelector('.video-title');
+            heading.textContent = data.title;
+          }
+        } catch (_) { /* API metadata may not be ready yet. */ }
+      }
+      window.onYouTubeIframeAPIReady = applyYouTubeTitles;
+      const tag = document.createElement('script');
+      tag.src = 'https://www.youtube.com/iframe_api';
+      tag.async = true;
+      document.head.appendChild(tag);
+    })();
+
+    // Niconico: the embedded player sends title metadata in its loadComplete message.
+    window.addEventListener('message', (event) => {
+      if (event.origin !== 'https://embed.nicovideo.jp') return;
+      let payload = event.data;
+      if (typeof payload === 'string') {
+        try { payload = JSON.parse(payload); } catch (_) { return; }
+      }
+      if (!payload || payload.eventName !== 'loadComplete' || !payload.data || !payload.data.videoInfo) return;
+      const playerId = payload.playerId;
+      if (playerId !== 'nico-1' && playerId !== 'nico-2') return;
+      const frame = document.querySelector(`iframe[src*="playerId=${playerId}"]`);
+      if (!frame) return;
+      const heading = frame.closest('.card').querySelector('.video-title');
+      const title = payload.data.videoInfo.title;
+      if (title) heading.textContent = title;
+    });
+
+
+  </script>
+
 </body>
 </html>
